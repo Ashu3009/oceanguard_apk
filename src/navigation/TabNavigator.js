@@ -1,8 +1,10 @@
 import React from 'react';
+import { Text } from 'react-native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import CapturedScreen from '../screens/CapturedScreen';
 import ApprovedScreen from '../screens/ApprovedScreen';
 import SuspectedScreen from '../screens/SuspectedScreen';
+import SettingsScreen from '../screens/SettingsScreen';
 
 const Tab = createBottomTabNavigator();
 
@@ -51,13 +53,21 @@ const TabNavigator = () => {
           tabBarLabel: 'Suspected',
         }}
       />
+      <Tab.Screen
+        name="Settings"
+        component={SettingsScreen}
+        options={{
+          tabBarIcon: ({ color }) => <TabIcon icon="⚙️" color={color} />,
+          tabBarLabel: 'Settings',
+        }}
+      />
     </Tab.Navigator>
   );
 };
 
 // Simple icon component for emojis
 const TabIcon = ({ icon, color }) => {
-  return <span style={{ fontSize: 24 }}>{icon}</span>;
+  return <Text style={{ fontSize: 24 }}>{icon}</Text>;
 };
 
 export default TabNavigator;

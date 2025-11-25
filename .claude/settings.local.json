@@ -11,7 +11,10 @@
       "Bash(netstat:*)",
       "Bash(findstr:*)",
       "Bash(taskkill /F /PID 18764)",
-      "Bash(npx expo-doctor:*)"
+      "Bash(npx expo-doctor:*)",
+      "Bash(taskkill:*)",
+      "Bash(copy App.js App.backup.js)",
+      "Bash(copy App.test.js App.js)"
     ],
     "deny": [],
     "ask": []

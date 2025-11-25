@@ -78,8 +78,8 @@ const CapturedScreen = () => {
   return (
     <View style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.title}>OceanGuard</Text>
-        <Text style={styles.subtitle}>Marine Wildlife Monitoring</Text>
+        <Text style={styles.title}>OceanGuard-2.0</Text>
+        <Text style={styles.subtitle}>Eyes of the Ocean</Text>
       </View>
 
       <TouchableOpacity
@@ -102,9 +102,10 @@ const CapturedScreen = () => {
         <View style={styles.emptyContainer}>
           <Text style={styles.emptyText}>No photos captured yet</Text>
           <Text style={styles.emptySubtext}>
-            Connect to ESP32-CAM WiFi:{'\n'}
-            Network: OceanGuard-CAM{'\n'}
-            Password: 1234
+            Make sure:{'\n'}
+            1. Phone and ESP32 on SAME WiFi{'\n'}
+            2. ESP32 is powered on{'\n'}
+            3. Press CAPTURE PHOTO button
           </Text>
         </View>
       ) : (

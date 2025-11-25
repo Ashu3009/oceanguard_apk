@@ -36,14 +36,14 @@ const PhotoCard = ({ photo, onApprove, onSuspect, onDelete, showActions = true }
               style={[styles.button, styles.approveButton]}
               onPress={() => onApprove(photo)}
             >
-              <Text style={styles.buttonText}>✅ Approve</Text>
+              <Text style={styles.buttonText}>Approve</Text>
             </TouchableOpacity>
 
             <TouchableOpacity
               style={[styles.button, styles.suspectButton]}
               onPress={() => onSuspect(photo)}
             >
-              <Text style={styles.buttonText}>⚠️ Suspect</Text>
+              <Text style={styles.buttonText}>Suspect</Text>
             </TouchableOpacity>
           </>
         )}
@@ -52,7 +52,7 @@ const PhotoCard = ({ photo, onApprove, onSuspect, onDelete, showActions = true }
           style={[styles.button, styles.deleteButton]}
           onPress={handleDelete}
         >
-          <Text style={styles.buttonText}>🗑️ Delete</Text>
+          <Text style={styles.buttonText}>Delete</Text>
         </TouchableOpacity>
       </View>
     </View>
